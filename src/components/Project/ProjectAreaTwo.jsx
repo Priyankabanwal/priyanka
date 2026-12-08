@@ -96,7 +96,7 @@ const ProjectAreaTwo = () => {
     //   className: "cat-two",
     // },
     {
-      url: "https://serrakirdar.com",
+      url: "https://renuoberoi.com/",
       src: "https://cdn.shopify.com/s/files/1/0778/3012/7901/files/Group_9.png?v=1735826832",
       title: "Renu-oberoi",
       desc: "DISCOVER THE WORLD OF RENU OBEROI",
@@ -199,6 +199,41 @@ const ProjectAreaTwo = () => {
       title: "Plant Provisions",
       desc: "Our plant-based deli slice flavors include Smokehouse, Tuscan Red Pepper, Wild Truffle, Mesquite BBQ and Chipotle Chili and will bring your sandwich to new heights!",
       className: "cat-five",
+    },
+    {
+      url: "https://marocmaroc.com/",
+      src: "https://cdn.shopify.com/s/files/1/0670/7442/4986/files/Group_1171283541_1.png?v=1796722750",
+      title: "MarocMaroc",
+      desc: "Luxury skincare inspired by Moroccan beauty traditions, Mediterranean botanicals, and authentic Hammam rituals.",
+      className: "cat-three",
+    },
+    {
+      url: "https://www.mumshandmade.com/",
+      src: "https://cdn.shopify.com/s/files/1/0670/7442/4986/files/Group_1171283543.png?v=1796723440",
+      title: "Mumshandmade",
+      desc: "Luxury handmade knitwear brand from Greece, specializing in premium cardigans and sweaters crafted by skilled artisans using traditional techniques.",
+      className: "cat-two",
+    },
+    {
+      url: "https://varracoroasting.com/",
+      src: "https://cdn.shopify.com/s/files/1/0670/7442/4986/files/Group_1171283544.png?v=1796723436",
+      title: "Varraco",
+      desc: "Specialty coffee brand celebrating bold Philippine coffee and exceptional beans sourced from independent farmers worldwide.",
+      className: "cat-one",
+    },
+    {
+      url: "https://shopbibena.com/",
+      src: "https://cdn.shopify.com/s/files/1/0670/7442/4986/files/Group_1171283545.png?v=1796723508",
+      title: "BibenaNova",
+      desc: "Family-focused brand offering innovative kids' sonic toothbrushes and instant print cameras, designed to make everyday routines and special moments more enjoyable.",
+      className: "cat-one",
+    },
+    {
+      url: "https://vyva.global/",
+      src: "https://cdn.shopify.com/s/files/1/0670/7442/4986/files/Group_1171283546.png?v=1796723506",
+      title: "VYVA",
+      desc: "Science-led wellness and skincare brand offering research-backed supplements and premium skincare formulations with a focus on transparency and everyday care.",
+      className: "cat-one",
     },
 
   ];

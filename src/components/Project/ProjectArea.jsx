@@ -113,7 +113,7 @@ const ProjectArea = () => {
         </div>
       </div>
 
-      <div className="project-shape-wrap">
+      {/* <div className="project-shape-wrap">
         <img
           src="/img/project/project_shape01.png"
           alt=""
@@ -124,7 +124,7 @@ const ProjectArea = () => {
           alt=""
           className="shape-two ribbonRotate"
         />
-      </div>
+      </div> */}
     </section>
   );
 };

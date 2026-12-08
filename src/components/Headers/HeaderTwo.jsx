@@ -122,13 +122,13 @@ const HeaderTwo = () => {
                         </li> */}
 
                         <li className={cn(isActiveClassName("/about-us"))}>
-                          <Link to="#about">About Us</Link>
+                          <a href="#about">About Us</a>
                         </li>
                         <li className={cn(isActiveClassName("/about-us"))}>
-                          <Link to="#service">Services</Link>
+                          <a href="#service">Services</a>
                         </li>
                         <li className={cn(isActiveClassName("/about-us"))}>
-                          <Link to="#portfolio">Portfolio</Link>
+                          <a href="#portfolio">Portfolio</a>
                         </li>
 
                         {/* <li
@@ -314,7 +314,7 @@ const HeaderTwo = () => {
                               </div>
                               <div className="content">
                                 <span>
-                                  Mohali , Chandigarh, 160071
+                                Noida, Uttar Pradesh, India
                                 </span>
                               </div>
                             </li>

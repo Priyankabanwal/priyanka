@@ -22,14 +22,17 @@ const AboutAreaTwo = () => {
               <div className="section-title white-title title-style-two mb-30">
                 <span className="sub-title">I'm a Shopify Developer</span>
                 <h2 className="title">
-                I Can Build Shopify Solutions <br />
-                That Fit Your Needs
-                </h2>
+                I Build High-Converting Shopify Stores That Drive Growth
+              </h2>
               </div>
               <p>
-              Hello there! I'm a Shopify Developer, and I’m incredibly passionate and dedicated to creating exceptional e-commerce experiences. With over 4 years of experience as a professional developer, I have mastered the skills and knowledge required to bring your online store to life.
-<br />
-From customizing themes to developing unique features, I ensure your Shopify store not only meets but exceeds your expectations. I enjoy every step of the development process, from ideation and collaboration to delivering a polished product.
+              Hello! I'm a Shopify Developer with 6+ years of experience building, customizing, and optimizing e-commerce stores, with a strong focus on D2C brands.
+
+I specialize in Shopify theme development, Liquid, JavaScript, custom functionality, UI/UX improvements, and third-party API integrations. From building Shopify stores from scratch to enhancing existing storefronts, I create seamless, responsive, and user-friendly shopping experiences.
+
+I don't just build Shopify websites — I focus on creating stores that look great, perform smoothly, and turn visitors into customers.
+
+Whether you need a custom Shopify store, advanced theme customization, new features, or conversion-focused improvements, I'm here to bring your ideas to life.
               </p>
               <Link to="https://wa.me/919991307653">
                 <span className="arrow">

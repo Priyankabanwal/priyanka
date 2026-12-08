@@ -41,7 +41,7 @@ const BannerTwo = () => {
                     </a>
                   </li>
                   <li>
-                    <a href="https://www.linkedin.com/in/priyankabanwal">
+                    <a href="https://www.linkedin.com/in/priyankabanwal/">
                       <img className="linsedhhhjh" src="https://cdn.shopify.com/s/files/1/0778/3012/7901/files/linkedin-svgrepo-com.svg?v=1735975286" alt="" />
                     </a>
                   </li>
