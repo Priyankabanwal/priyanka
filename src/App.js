@@ -14,6 +14,7 @@ import ContactPage from "./pages/ContactPage";
 import BlogPage from "./pages/Blog/BlogPage";
 import BlogDetailsPage from "./pages/Blog/BlogDetailsPage";
 import AnimatedCursor from "react-animated-cursor";
+import { Analytics } from "@vercel/analytics/react";
 
 function App() {
   useEffect(() => {
@@ -35,6 +36,7 @@ function App() {
 
   return (
     <>
+      <Analytics />
       <AnimatedCursor
         innerSize={8}
         outerSize={32}
