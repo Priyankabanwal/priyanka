@@ -1,5 +1,4 @@
 import React from "react";
-import CounterAreaItem from "./CounterAreaItem ";
 
 const CounterArea = () => {
   return (

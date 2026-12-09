@@ -122,9 +122,9 @@ const ProjectAreaThree = () => {
         </div>
       </div>
 
-      <div className="project-shape-wrap-two">
+      {/* <div className="project-shape-wrap-two">
         <img src="/img/images/h3_project_shape.png" alt="" />
-      </div>
+      </div> */}
     </section>
   );
 };

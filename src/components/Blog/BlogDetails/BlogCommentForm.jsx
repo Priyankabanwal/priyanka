@@ -7,7 +7,7 @@ const BlogCommentForm = () => {
         <h2 className="title">I Leave Your Comment</h2>
       </div>
 
-      <div className="comment-form">
+      <div className="comment-form" id="comment-form">
         <form action="#">
           <div className="row">
             <div className="col-md-6">

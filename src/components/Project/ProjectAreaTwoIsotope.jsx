@@ -157,9 +157,9 @@ const ProjectAreaTwoIsotope = () => {
         </div>
       </div>
 
-      <div className="project-shape">
+      {/* <div className="project-shape">
         <img src="/img/project/h2_project_shape.png" alt="" />
-      </div>
+      </div> */}
     </section>
   );
 };

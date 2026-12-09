@@ -40,10 +40,11 @@ const SliderAreaItem = () => {
                 <Popup
                   trigger={
                     <a
-                      href="#"
+                      href="https://www.youtube.com/watch?v=bixR-KIJKYM"
                       className="popup-video"
                       data-animation="fadeInRight"
                       data-delay=".6s"
+                      onClick={(e) => e.preventDefault()}
                     >
                       See Live Demo <i className="fas fa-play pulse"></i>
                     </a>

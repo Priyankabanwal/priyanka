@@ -35,9 +35,9 @@ const ProjectDetailsArea = () => {
         </div>
       </div>
 
-      <div className="project-shape-wrap">
+      {/* <div className="project-shape-wrap">
         <img src="/img/images/services_details_shape.png" alt="" />
-      </div>
+      </div> */}
     </section>
   );
 };

@@ -37,23 +37,23 @@ const FooterThree = () => {
                   <ul className="list-wrap">
                     <li className="title">Follow us</li>
                     <li>
-                      <a href="#">
-                        <img src="/img/icon/footer_icon01.png" alt="" />
+                      <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
+                        <img src="/img/icon/footer_icon01.png" alt="Facebook" />
                       </a>
                     </li>
                     <li>
-                      <a href="#">
-                        <img src="/img/icon/footer_icon02.png" alt="" />
+                      <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer">
+                        <img src="/img/icon/footer_icon02.png" alt="Twitter" />
                       </a>
                     </li>
                     <li>
-                      <a href="#">
-                        <img src="/img/icon/footer_icon03.png" alt="" />
+                      <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                        <img src="/img/icon/footer_icon03.png" alt="Instagram" />
                       </a>
                     </li>
                     <li>
-                      <a href="#">
-                        <img src="/img/icon/footer_icon04.png" alt="" />
+                      <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+                        <img src="/img/icon/footer_icon04.png" alt="LinkedIn" />
                       </a>
                     </li>
                   </ul>
